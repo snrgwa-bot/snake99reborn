@@ -395,8 +395,10 @@
             .hero-content, .steps, .stats-grid { max-width: 1020px; }
         }
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
     <!-- Navigation -->
     <nav>
         <div class="nav-container">
@@ -410,6 +412,7 @@
             </ul>
         </div>
     </nav>
+<main id="main" tabindex="-1">
 
     <!-- Hero Section -->
     <section class="hero">
@@ -524,7 +527,8 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+</main>
+<footer>
         <div class="footer-content">
             <div class="footer-links">
                 <a href="index.html">Home</a>

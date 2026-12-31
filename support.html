@@ -347,8 +347,10 @@
             .nav-container, .footer-content { max-width: 1500px; }
         }
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
     <!-- Navigation -->
     <nav>
         <div class="nav-container">
@@ -370,7 +372,7 @@
     </header>
 
     <!-- Main Content -->
-    <main class="content">
+    <main class="content" id="main" tabindex="-1">
         <!-- Contact Section -->
         <section class="contact-section">
             <h2>📧 Contact Us</h2>
